@@ -1,3 +1,5 @@
+-- Aggregate function
+-- sum
 use sql_store;
 select 
    sum(Marks)
